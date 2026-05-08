@@ -1,0 +1,14 @@
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.AssemblyInfoInputs.cache
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.AssemblyInfo.cs
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.csproj.CoreCompileInputs.cache
+/Users/thuythanh/BreakoutGame/bin/Debug/net10.0/BreakoutGame
+/Users/thuythanh/BreakoutGame/bin/Debug/net10.0/BreakoutGame.deps.json
+/Users/thuythanh/BreakoutGame/bin/Debug/net10.0/BreakoutGame.runtimeconfig.json
+/Users/thuythanh/BreakoutGame/bin/Debug/net10.0/BreakoutGame.dll
+/Users/thuythanh/BreakoutGame/bin/Debug/net10.0/BreakoutGame.pdb
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.dll
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/refint/BreakoutGame.dll
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.pdb
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/BreakoutGame.genruntimeconfig.cache
+/Users/thuythanh/BreakoutGame/obj/Debug/net10.0/ref/BreakoutGame.dll
